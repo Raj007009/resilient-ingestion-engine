@@ -1,0 +1,6 @@
+target/
+output/
+config/application.properties
+.idea/
+*.iml
+.vscode/

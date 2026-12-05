@@ -1,0 +1,24 @@
+# Copy this file to config/application.properties and fill in real values.
+# Any key can be overridden by an environment variable: uppercase it and
+# replace dots with underscores (api.base.url -> API_BASE_URL).
+# Use CONFIG_FILE=/path/to/file.properties to load a different file.
+
+# --- Required ---
+api.base.url=https://api.example.com
+api.endpoint=/v1/records
+api.username=your-username
+api.password=your-password
+
+# --- Optional (defaults shown) ---
+http.connect.timeout.seconds=10
+http.request.timeout.seconds=30
+retry.max.retries=3
+retry.delay.millis=1000
+
+# Where the cursor goes in the request, and where to find data in the response.
+# A value starting with "/" is a JSON Pointer for nested fields, e.g. /meta/next
+pagination.cursor.param=cursor
+pagination.next.cursor.field=next_cursor
+pagination.records.field=data
+
+output.file=output/records.json
